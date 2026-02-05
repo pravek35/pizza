@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">CRUST</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="order-btn">Order Online</button>
+
+    <!-- CART ICON -->
+    <div class="cart" onclick="openCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+
+<section class="menu-page">
+    <h1>Our Delicious Menu</h1>
+
+    <div class="menu-grid">
+
+    <div class="menu-card">
+        <img src="images/pizza1.jpg">
+        <h3>Classic Cheese</h3>
+        <p>₹199</p>
+        <button onclick="addToCart('Classic Cheese',199)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/pizza2.jpg">
+        <h3>Veggie Delight</h3>
+        <p>₹249</p>
+        <button onclick="addToCart('Veggie Delight',249)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/pizza3.jpg">
+        <h3>Spicy Paneer</h3>
+        <p>₹279</p>
+        <button onclick="addToCart('Spicy Paneer',279)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/pizza4.jpg">
+        <h3>Smoky BBQ</h3>
+        <p>₹299</p>
+        <button onclick="addToCart('Smoky BBQ',299)">Add to Cart</button>
+    </div>
+
+</div>
+
+</section>
+<div class="cart-popup" id="cartPopup">
+    <div class="cart-box">
+        <span class="close-btn" onclick="closeCart()">&times;</span>
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

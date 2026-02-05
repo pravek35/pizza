@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crust Pizza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">CRUST</div>
+    <nav>
+        <a href="menu.html">Our Menu</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="#">Dish</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="order-btn" onclick="openOrder()">Order Online</button>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hot & Fresh Pizza</h1>
+        <p>Delicious flavors delivered to your door</p>
+        <button onclick="openOrder()" class="hero-btn">ORDER NOW</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="images/pizza.jpg" class="pizza">
+    </div>
+</section>
+<section class="circle-menu">
+    <div class="pizza-center">
+        <img src="images/pizza1.jpg" class="pizza-main">
+    </div>
+
+    <div class="arc-item" style="--i:0;">Veggie</div>
+    <div class="arc-item" style="--i:1;">Cheese</div>
+    <div class="arc-item" style="--i:2;">Spicy</div>
+    <div class="arc-item" style="--i:3;">Smoky</div>
+    <div class="arc-item" style="--i:4;">Classic</div>
+    <div class="arc-item" style="--i:5;">BBQ</div>
+</section>
+
+
+<!-- MENU SECTION -->
+<section class="menu">
+    <h2>Our Special Pizzas</h2>
+    <div class="pizza-list">
+        <div class="card">Veggie Pizza</div>
+        <div class="card">Classic Cheese</div>
+        <div class="card">Spicy Pepper</div>
+        <div class="card">Smoky Delight</div>
+    </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations">
+    <h2>Visit Our Locations</h2>
+    <div class="loc-box">
+        <p><b>Lucknow</b> - 12PM to 9PM</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+<!-- ORDER POPUP -->
+<div class="order-popup" id="orderPopup">
+    <div class="order-box">
+        <span class="close-btn" onclick="closeOrder()">&times;</span>
+        <h2>Order Pizza</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="tel" placeholder="Phone Number">
+
+        <select>
+            <option>Select Pizza</option>
+            <option>Classic Cheese</option>
+            <option>Veggie Delight</option>
+            <option>Spicy Paneer</option>
+            <option>Smoky BBQ</option>
+        </select>
+
+        <button class="submit-order">Place Order</button>
+    </div>
+</div>
+
+</body>
+</html>
